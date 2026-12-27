@@ -1,6 +1,6 @@
 {
   "name": "dsh-astra-receipt",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "会话小票：追踪模型与子代理的 Token 用量，并按本机单价估算费用。",
@@ -35,7 +35,7 @@
   },
   "license": "MIT",
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": ">=0.3.0-rc.1 <0.5.0-0"
   },
   "repository": {
     "type": "git",

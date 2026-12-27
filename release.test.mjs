@@ -19,7 +19,7 @@ test('the package manifest declares the installable bundle and public metadata',
   assert.match(pkg.version, /^\d+\.\d+\.\d+$/);
   assert.equal(pkg.type, 'module');
   assert.equal(pkg.license, 'MIT');
-  assert.equal(pkg.engines?.dsh, '^0.3.0-rc.5');
+  assert.equal(pkg.engines?.dsh, '>=0.3.0-rc.1 <0.5.0-0');
   assert.equal(pkg.repository?.url, 'https://github.com/camik86/dsh-astra-receipt.git');
   assert.equal(pkg.dsh?.bundle?.patch, './cordis.patch.yml');
   assert.deepEqual(pkg.dsh?.client?.inject, ['@deepseek-ai/dsh-client-ui-conversation', '@deepseek-ai/dsh-client-locale']);
